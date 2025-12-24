@@ -6,7 +6,14 @@
     <description>Recent content on Kacper Leszczyński</description>
     <generator>Hugo</generator>
     <language>pl</language>
-    <lastBuildDate></lastBuildDate>
+    <lastBuildDate>Wed, 24 Dec 2025 03:36:45 +0100</lastBuildDate>
     <atom:link href="http://kacper-leszczynski.pl/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SerwerVPS</title>
+      <link>http://kacper-leszczynski.pl/blog/serwervps/</link>
+      <pubDate>Wed, 24 Dec 2025 03:36:45 +0100</pubDate>
+      <guid>http://kacper-leszczynski.pl/blog/serwervps/</guid>
+      <description>&lt;h1 id=&#34;sprawdzam-działanie-hugo&#34;&gt;&#xA;  Sprawdzam działanie Hugo&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#sprawdzam-dzia%c5%82anie-hugo&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;</description>
+    </item>
   </channel>
 </rss>

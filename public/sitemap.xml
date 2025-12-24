@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://kacper-leszczynski.pl/blog/</loc>
+    <lastmod>2025-12-24T11:58:59+01:00</lastmod>
+  </url><url>
     <loc>http://kacper-leszczynski.pl/</loc>
-    <lastmod>2025-12-23T22:41:19+01:00</lastmod>
+    <lastmod>2025-12-24T11:58:59+01:00</lastmod>
   </url><url>
-    <loc>http://kacper-leszczynski.pl/post/</loc>
-    <lastmod>2025-12-23T22:41:19+01:00</lastmod>
-  </url><url>
-    <loc>http://kacper-leszczynski.pl/posts/</loc>
-    <lastmod>2025-12-23T22:13:58+01:00</lastmod>
+    <loc>http://kacper-leszczynski.pl/blog/serwervps/</loc>
+    <lastmod>2025-12-24T03:36:45+01:00</lastmod>
   </url><url>
     <loc>http://kacper-leszczynski.pl/categories/</loc>
   </url><url>
